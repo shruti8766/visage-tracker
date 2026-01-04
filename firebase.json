@@ -1,0 +1,42 @@
+{
+  "functions": {
+    "source": "functions",
+    "runtime": "python311",
+    "ignore": [
+      "node_modules",
+      ".git",
+      "firebase-debug.log",
+      "firebase-debug.*.log"
+    ]
+  },
+  "hosting": {
+    "site":"visagetrack-2f725",
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      { "source": "/login", "function": "visage_api" },
+      { "source": "/signup", "function": "visage_api" },
+      { "source": "/google", "function": "visage_api" },
+      { "source": "/students", "function": "visage_api" },
+      { "source": "/students/**", "function": "visage_api" },
+      { "source": "/faces", "function": "visage_api" },
+      { "source": "/faces/**", "function": "visage_api" },
+      { "source": "/attendance", "function": "visage_api" },
+      { "source": "/attendance/**", "function": "visage_api" },
+      { "source": "/devices", "function": "visage_api" },
+      { "source": "/devices/**", "function": "visage_api" },
+      { "source": "/process-frame", "function": "process_frame_v2" },
+      { "source": "/chat", "function": "visage_api" },
+      { "source": "/health", "function": "visage_api" },
+      { "source": "/ws/**", "function": "visage_api" },
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "VisageTrack",
+  "description": "Professional, privacy-first face recognition attendance system. Secure, lightweight, and user-owned.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,0 +1,21 @@
+# Firebase Functions
+firebase_functions~=0.1.0
+firebase-admin>=6.0.0
+
+# Flask and Web Framework
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Computer Vision and Face Recognition
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+insightface>=0.7.3
+onnxruntime>=1.16.0
+scipy>=1.10.0
+
+# Google Authentication
+google-auth>=2.23.0
+google-auth-oauthlib>=1.1.0
+
+# Database
+# SQLite is included with Python, no external package needed
